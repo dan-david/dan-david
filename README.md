@@ -1,17 +1,11 @@
-### Hi, I'm Daniel David 👋
-<div>
- </div>
- 
-- 🔬 I’m passionate about AI & ML.
+# Daniel David
 
-  ##
-<div> 
-  <a href = "mailto:c.daniel.david@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="[https://www.linkedin.com/in/dan-david/](https://www.linkedin.com/in/danielcdavid/)" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
+Staff AI engineer in Lisbon. I build computer vision that works in real time.
 
+For three years I have made the vision models of a robot that performs cataract surgery: models that classify, segment and track the anatomy of the eye in surgical-microscope and OCT images, and the inference engineering that took one of them from 1 Hz to 50 Hz (quantization, TensorRT, zero-copy GPU memory).
 
-<!---
-dan-david/dan-david is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Most of that work lives inside a medical-device company. The public part starts here: measurements of how fast local models really run, and tests of how well they handle Brazilian Portuguese, are on the way.
+
+Python · PyTorch · TensorRT · CUDA · MLflow
+
+[danieldavid.apexdigitallabs.io](https://danieldavid.apexdigitallabs.io) · [LinkedIn](https://www.linkedin.com/in/danielcdavid) · [c.daniel.david@gmail.com](mailto:c.daniel.david@gmail.com)
