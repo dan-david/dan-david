@@ -1,11 +1,21 @@
-# Daniel David
+# Hi, I'm Daniel 👋
 
-Staff AI engineer in Lisbon. I build computer vision that works in real time.
+**Staff AI engineer in Lisbon. AI R&D that works in the real world.**
 
-For three years I have made the vision models of a robot that performs cataract surgery: models that classify, segment and track the anatomy of the eye in surgical-microscope and OCT images, and the inference engineering that took one of them from 1 Hz to 50 Hz (quantization, TensorRT, zero-copy GPU memory).
+For the last three years I have built the AI of a robot that performs eye surgery: models that see and track the anatomy
+in real time, and the engineering that made one of them go from 1 to 50 answers a second (quantization, TensorRT,
+zero-copy GPU memory). Before that: alignment work on ChatGPT with OpenAI researchers, and machine learning at Michelin.
 
-Most of that work lives inside a medical-device company. The public part starts here: measurements of how fast local models really run, and tests of how well they handle Brazilian Portuguese, are on the way.
+### What I work on now
+- **Agents in the real world:** testing what AI agents can actually do on their own, and what it costs.
+- **Local inference:** how fast language and image models run on the hardware you already have, quantized or not.
+- **The economics of AI:** cost per task, local vs. cloud, measured rather than guessed.
 
-Python · PyTorch · TensorRT · CUDA · MLflow
+### Here
+- [**danieldavid-site**](https://github.com/dan-david/danieldavid-site): my personal site, one hand-written page with
+  hover-drawn cards, served from a Mac behind a Cloudflare Tunnel.
+- More to come as the experiments above go public.
 
-[danieldavid.apexdigitallabs.io](https://danieldavid.apexdigitallabs.io) · [LinkedIn](https://www.linkedin.com/in/danielcdavid) · [c.daniel.david@gmail.com](mailto:c.daniel.david@gmail.com)
+`Python` · `PyTorch` · `TensorRT` · `CUDA` · `MLX` · `LLM agents` · `M.S. Analytics, Georgia Tech`
+
+**[danieldavid.apexdigitallabs.io](https://danieldavid.apexdigitallabs.io)** · [LinkedIn](https://www.linkedin.com/in/danielcdavid)
